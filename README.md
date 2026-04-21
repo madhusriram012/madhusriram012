@@ -100,14 +100,6 @@ An admin dashboard for managing food delivery systems — overseeing orders, rid
 
 ---
 
-### 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=madhusriram012&theme=darkhub&no-frame=true&column=7&margin-w=10" />
-</p>
-
----
-
 ### 📈 Contribution Graph
 
 <p align="center">
@@ -120,8 +112,8 @@ An admin dashboard for managing food delivery systems — overseeing orders, rid
 
 <p align="center">
   <a href="https://github.com/madhusriram012"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/madhusriram012"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:madhusriram012@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/madhu-sriram-s-v-6b37561b5/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:srirammadhu100@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 <p align="center">
